@@ -12,18 +12,19 @@ I specialize in frontend development while handling backend, APIs, authenticatio
 ### 🚀 Projects
 - **Echo** — Social Media Web App  
   Next.js, PostgreSQL (Prisma)  
-  Authentication, posts, follows, and real-time chat using OAuth (Google)  
+  Session-based Authentication , posts, follows, and real-time chat using OAuth (Google)  
 
-- **Virtual Question Bank** — Exam Platform  
+- **Virtual Question Bank** — Exam Prepration Platform  
   Next.js, Express.js, MongoDB (Mongoose)  
   Timed exams, analytics, admin/student dashboards with JWT-based role access  
 
 - **BoostMe** — Creator Support App  
   Next.js, MongoDB (Mongoose), NextAuth  
-  Creator profiles, donation flows, dashboards, and secure authentication  
+  Creator profiles, donation flows with payfast(test environment), dashboards, and secure authentication  
 
 ### 🌐 Portfolio
-Check out live demos and more projects: [Portfolio Repo](https://github.com/your-username/portfolio)
+- [Live Demo](https://wareesha-jannat-portfolio.vercel.app)  
+- [GitHub Repo](https://github.com/wareesha-Jannat/portfolio)
 
 ### 🎯 Career Focus
 Looking for **Frontend & Full-Stack Developer roles** to build production-ready applications, contribute to development teams, and grow with modern web technologies.
