@@ -24,7 +24,7 @@ I specialize in frontend development while handling backend, APIs, authenticatio
 
 ### 🌐 Portfolio
 - [Live Demo](https://wareesha-jannat-portfolio.vercel.app)  
-- [GitHub Repo](https://github.com/wareesha-Jannat/portfolio)
+- [GitHub Repo](https://github.com/wareesha-Jannat/wareesha-Jannat-portfolio)
 
 ### 🎯 Career Focus
 Looking for **Frontend & Full-Stack Developer roles** to build production-ready applications, contribute to development teams, and grow with modern web technologies.
