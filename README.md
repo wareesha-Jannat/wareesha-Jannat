@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-I'm a **Full-Stack Next.js Developer** building real-world web applications.  
+I'm a **Full-Stack Web Developer** building real-world web applications.  
 I specialize in frontend development while handling backend, APIs, authentication, and database logic.
 
 ### 🛠 Tech Stack
